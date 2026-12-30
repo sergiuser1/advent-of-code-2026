@@ -5,5 +5,5 @@ mod day03;
 fn main() {
     // day01::day01();
     // day02::day02part2();
-    day03::day03();
+    day03::day03part02();
 }
